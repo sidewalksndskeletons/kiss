@@ -20,8 +20,8 @@ l=$n$(
         sed s,.\*/depends:,,
 
         # Exclude packages which are not really orphans.
-        printf '%s\n' baseinit baselayout busybox e2fsprogs gcc \
-                      git kiss gmake musl
+        printf '%s\n' baseinit baselayout busybox jfsutils llvm \
+                      git kiss gmake musl dosfstools pigz
     } |
 
     # Remove duplicates.
